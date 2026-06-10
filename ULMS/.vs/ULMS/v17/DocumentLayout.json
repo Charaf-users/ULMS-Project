@@ -1,0 +1,154 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\charaf eddine jador\\OneDrive\\Desktop\\UMLS-Project\\ULMS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BFB6B315-04C9-4FD6-92D7-71ACB39F276B}|ULMS.csproj|c:\\users\\charaf eddine jador\\onedrive\\desktop\\umls-project\\ulms\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFB6B315-04C9-4FD6-92D7-71ACB39F276B}|ULMS.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFB6B315-04C9-4FD6-92D7-71ACB39F276B}|ULMS.csproj|c:\\users\\charaf eddine jador\\onedrive\\desktop\\umls-project\\ulms\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFB6B315-04C9-4FD6-92D7-71ACB39F276B}|ULMS.csproj|solutionrelative:forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFB6B315-04C9-4FD6-92D7-71ACB39F276B}|ULMS.csproj|c:\\users\\charaf eddine jador\\onedrive\\desktop\\umls-project\\ulms\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{BFB6B315-04C9-4FD6-92D7-71ACB39F276B}|ULMS.csproj|solutionrelative:forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFB6B315-04C9-4FD6-92D7-71ACB39F276B}|ULMS.csproj|c:\\users\\charaf eddine jador\\onedrive\\desktop\\umls-project\\ulms\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{BFB6B315-04C9-4FD6-92D7-71ACB39F276B}|ULMS.csproj|solutionrelative:app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFB6B315-04C9-4FD6-92D7-71ACB39F276B}|ULMS.csproj|c:\\users\\charaf eddine jador\\onedrive\\desktop\\umls-project\\ulms\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFB6B315-04C9-4FD6-92D7-71ACB39F276B}|ULMS.csproj|solutionrelative:properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFB6B315-04C9-4FD6-92D7-71ACB39F276B}|ULMS.csproj|c:\\users\\charaf eddine jador\\onedrive\\desktop\\umls-project\\ulms\\forms\\reportsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFB6B315-04C9-4FD6-92D7-71ACB39F276B}|ULMS.csproj|solutionrelative:forms\\reportsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFB6B315-04C9-4FD6-92D7-71ACB39F276B}|ULMS.csproj|c:\\users\\charaf eddine jador\\onedrive\\desktop\\umls-project\\ulms\\forms\\reportsform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFB6B315-04C9-4FD6-92D7-71ACB39F276B}|ULMS.csproj|solutionrelative:forms\\reportsform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "C:\\Users\\charaf eddine jador\\OneDrive\\Desktop\\UMLS-Project\\ULMS\\Forms\\LoginForm.cs",
+              "RelativeDocumentMoniker": "Forms\\LoginForm.cs",
+              "ToolTip": "C:\\Users\\charaf eddine jador\\OneDrive\\Desktop\\UMLS-Project\\ULMS\\Forms\\LoginForm.cs",
+              "RelativeToolTip": "Forms\\LoginForm.cs",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAnwEAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T09:36:48.764Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LoginForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\charaf eddine jador\\OneDrive\\Desktop\\UMLS-Project\\ULMS\\Forms\\LoginForm.cs",
+              "RelativeDocumentMoniker": "Forms\\LoginForm.cs",
+              "ToolTip": "C:\\Users\\charaf eddine jador\\OneDrive\\Desktop\\UMLS-Project\\ULMS\\Forms\\LoginForm.cs [Design]",
+              "RelativeToolTip": "Forms\\LoginForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T09:36:44.966Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\charaf eddine jador\\OneDrive\\Desktop\\UMLS-Project\\ULMS\\App.config",
+              "RelativeDocumentMoniker": "App.config",
+              "ToolTip": "C:\\Users\\charaf eddine jador\\OneDrive\\Desktop\\UMLS-Project\\ULMS\\App.config",
+              "RelativeToolTip": "App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-06-10T09:33:29.656Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\charaf eddine jador\\OneDrive\\Desktop\\UMLS-Project\\ULMS\\Properties\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "Properties\\AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\charaf eddine jador\\OneDrive\\Desktop\\UMLS-Project\\ULMS\\Properties\\AssemblyInfo.cs",
+              "RelativeToolTip": "Properties\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T09:33:05.239Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ReportsForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\charaf eddine jador\\OneDrive\\Desktop\\UMLS-Project\\ULMS\\Forms\\ReportsForm.Designer.cs",
+              "RelativeDocumentMoniker": "Forms\\ReportsForm.Designer.cs",
+              "ToolTip": "C:\\Users\\charaf eddine jador\\OneDrive\\Desktop\\UMLS-Project\\ULMS\\Forms\\ReportsForm.Designer.cs",
+              "RelativeToolTip": "Forms\\ReportsForm.Designer.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAAAMsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T09:31:40.867Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ReportsForm.cs",
+              "DocumentMoniker": "C:\\Users\\charaf eddine jador\\OneDrive\\Desktop\\UMLS-Project\\ULMS\\Forms\\ReportsForm.cs",
+              "RelativeDocumentMoniker": "Forms\\ReportsForm.cs",
+              "ToolTip": "C:\\Users\\charaf eddine jador\\OneDrive\\Desktop\\UMLS-Project\\ULMS\\Forms\\ReportsForm.cs",
+              "RelativeToolTip": "Forms\\ReportsForm.cs",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAAAI4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T09:31:21.871Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\charaf eddine jador\\OneDrive\\Desktop\\UMLS-Project\\ULMS\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\charaf eddine jador\\OneDrive\\Desktop\\UMLS-Project\\ULMS\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAqwAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T09:13:11.986Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
